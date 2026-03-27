@@ -1,0 +1,20 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="url(#bg)"/>
+  <path d="M228 252C228 214.445 258.445 184 296 184H354C395.421 184 429 217.579 429 259V286H228V252Z" fill="#8D532D"/>
+  <path d="M358 174L392 124L434 142L414 192L358 174Z" fill="#D6A555"/>
+  <path d="M436 146L466 132L472 172L432 186L436 146Z" fill="#3C6748"/>
+  <path d="M252 286V354" stroke="#593318" stroke-width="16" stroke-linecap="round"/>
+  <path d="M304 286V356" stroke="#593318" stroke-width="16" stroke-linecap="round"/>
+  <path d="M372 286V354" stroke="#593318" stroke-width="16" stroke-linecap="round"/>
+  <path d="M420 286V356" stroke="#593318" stroke-width="16" stroke-linecap="round"/>
+  <path d="M226 228L180 194" stroke="#F1DFC7" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="114" cy="96" r="62" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="60" y="332" fill="#FFFAF3" font-size="42" font-family="PingFang SC, Noto Sans CJK SC, sans-serif">唐三彩马</text>
+  <text x="60" y="374" fill="#F9E1BF" font-size="22" font-family="PingFang SC, Noto Sans CJK SC, sans-serif">盛唐审美 · 釉色斑斓</text>
+  <defs>
+    <linearGradient id="bg" x1="52" y1="30" x2="596" y2="388" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25334D"/>
+      <stop offset="1" stop-color="#C57A2A"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="url(#bg)"/>
+  <path d="M256 118H386L402 168L446 190V312H196V186L240 168L256 118Z" fill="#805D33"/>
+  <path d="M240 118C240 104.745 250.745 94 264 94H378C391.255 94 402 104.745 402 118V140H240V118Z" fill="#9A7241"/>
+  <path d="M218 312L192 370" stroke="#593B1D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M320 312V378" stroke="#593B1D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M424 312L450 370" stroke="#593B1D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M456 192C488 178 514 156 530 126" stroke="#C9A26B" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="160" cy="112" r="64" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="68" y="332" fill="#FFF8EA" font-size="42" font-family="PingFang SC, Noto Sans CJK SC, sans-serif">青铜爵</text>
+  <text x="68" y="374" fill="#F6DFC1" font-size="22" font-family="PingFang SC, Noto Sans CJK SC, sans-serif">商代礼器 · 温酒器形</text>
+  <defs>
+    <linearGradient id="bg" x1="54" y1="34" x2="598" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F3D4C"/>
+      <stop offset="1" stop-color="#B37A39"/>
+    </linearGradient>
+  </defs>
+</svg>

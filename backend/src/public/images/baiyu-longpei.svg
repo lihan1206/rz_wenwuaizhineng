@@ -1,0 +1,16 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="url(#bg)"/>
+  <circle cx="330" cy="204" r="116" fill="#D9F1EC" fill-opacity="0.8"/>
+  <path d="M268 150C300 112 358 112 392 140C426 168 434 222 404 256C388 274 364 286 336 286C308 286 278 274 258 254C226 222 236 184 268 150Z" stroke="#4F877C" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M298 180C324 156 360 152 384 170" stroke="#7CB6AB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M286 226C316 214 344 220 372 244" stroke="#7CB6AB" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="140" cy="102" r="58" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="58" y="332" fill="#F5FFFD" font-size="42" font-family="PingFang SC, Noto Sans CJK SC, sans-serif">白玉龙纹佩</text>
+  <text x="58" y="374" fill="#D6F0E9" font-size="22" font-family="PingFang SC, Noto Sans CJK SC, sans-serif">战国礼玉 · 纹样流动</text>
+  <defs>
+    <linearGradient id="bg" x1="50" y1="24" x2="594" y2="392" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#214453"/>
+      <stop offset="1" stop-color="#7DBFB2"/>
+    </linearGradient>
+  </defs>
+</svg>
